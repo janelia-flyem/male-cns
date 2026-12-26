@@ -8,6 +8,12 @@ glightbox: true
 
 # :fontawesome-solid-list: Release notes
 
+**v1.0.1 (Dec 25, 2026)**
+
+- No segmentation or connectivity changes from v1.0
+- Updated some cell types and hemilineages
+- Improved skeleton resolution
+
 **v1.0 (June 8, 2026)**
 
 - Minor proofreading changes
